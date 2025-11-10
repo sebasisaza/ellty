@@ -1,0 +1,10 @@
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
